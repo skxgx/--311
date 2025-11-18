@@ -85,10 +85,10 @@ print(f"НОД({n}, {phone_memory}):", math.gcd(n, phone_memory))
 # Задние №1
 # Рисунок Сердечка
 t = np.linspace(0, 2 * np.pi, 100)
-x_cat = 16 * np.sin(t)**3
-y_cat = 13 * np.cos(t) - 5 * np.cos(2*t) - 2 * np.cos(3*t) - np.cos(4*t)
+x_heart = 16 * np.sin(t)**3
+y_heart = 13 * np.cos(t) - 5 * np.cos(2*t) - 2 * np.cos(3*t) - np.cos(4*t)
 
-plt.plot(x_cat, y_cat, color='black', linewidth=2)
+plt.plot(x_heart, y_heart, color='black', linewidth=2)
 plt.title('Сердечко')
 plt.axis('equal')
 plt.show()
